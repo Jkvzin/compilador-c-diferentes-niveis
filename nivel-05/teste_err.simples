@@ -1,0 +1,5 @@
+programa teste
+  inteiro contador
+inicio
+  contador = 1
+fim

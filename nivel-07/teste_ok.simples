@@ -1,0 +1,13 @@
+programa teste
+  inteiro contador, i
+inicio
+  contador <- 0
+  enquanto contador < 5 faca
+    escreval contador
+    contador <- contador + 1
+  fimenquanto
+
+  para i de 1 ate 10 passo 1 faca
+    escreval i
+  fimpara
+fim

@@ -1,0 +1,7 @@
+programa teste
+  inteiro x
+inicio
+  leia x
+  escreval x
+  x <- 10
+fim

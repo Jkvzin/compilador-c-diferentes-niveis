@@ -1,0 +1,5 @@
+programa teste
+  inteiro y
+inicio
+  leia 10
+fim

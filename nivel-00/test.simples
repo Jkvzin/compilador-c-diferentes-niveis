@@ -1,0 +1,12 @@
+// Test file for Lexical Analyzer
+programa teste_lexer
+inicio
+    inteiro x, y; // Variables
+    
+    x <- 10 /* Initializing x with 10 */;
+    escreva(x);
+    leia(y);
+    
+    // Testing arithmetic operators
+    y <- x + 5 - 2 * 3 div 1;
+fim

@@ -1,0 +1,9 @@
+programa teste
+  inteiro x, y
+  flutuante z
+inicio
+  x <- 10 + 5 * 2
+  y <- (x + 1) div 3
+  z <- nao (x > y e y = 5)
+  escreval z
+fim

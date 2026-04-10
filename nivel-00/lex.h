@@ -1,0 +1,33 @@
+#ifndef LEX_H
+#define LEX_H
+
+// Keywords
+#define TOK_PROGRAMA     1
+#define TOK_INICIO       2
+#define TOK_FIM          3
+#define TOK_INTEIRO      4
+#define TOK_LEIA         5
+#define TOK_ESCREVA      6
+
+// Operators and Symbols
+#define TOK_MAIS         7
+#define TOK_MENOS        8
+#define TOK_MULT         9
+#define TOK_DIV          10
+#define TOK_ATRIB        11 // <-
+#define TOK_ABRE_PAR     12
+#define TOK_FECHA_PAR    13
+#define TOK_VIRGULA      14
+#define TOK_PONTO_VIRGULA 15
+
+// Dynamic Tokens
+#define TOK_ID           16
+#define TOK_NUM_INT      17
+
+// End of File
+#define TOK_EOF          18
+
+// Error token (internal use)
+#define TOK_ERROR        19
+
+#endif // LEX_H

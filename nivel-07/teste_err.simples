@@ -1,0 +1,7 @@
+programa teste
+  inteiro i
+inicio
+  para i ate 10 passo 1 faca
+    escreva i
+  fimpara
+fim

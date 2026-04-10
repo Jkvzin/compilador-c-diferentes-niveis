@@ -1,0 +1,25 @@
+programa master
+  inteiro w, x, y, z
+inicio
+  leia x
+  leia y
+
+  z <- 0
+  w <- x + y * 2
+
+  se w > 10 entao
+    z <- z + 1
+    escreval z
+  senao
+    escreval 0
+  fimse
+
+  enquanto z < 5 faca
+    z <- z + 2
+    escreva z
+  fimenquanto
+
+  para w de 1 ate 3 passo 1 faca
+    escreval w
+  fimpara
+fim

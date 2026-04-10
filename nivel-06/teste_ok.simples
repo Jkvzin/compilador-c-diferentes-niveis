@@ -1,0 +1,13 @@
+programa teste
+  inteiro x
+inicio
+  leia x
+  se x > 0 entao
+    escreval x
+  senao
+    escreval 0
+  fimse
+  se x = 0 entao
+    escreval 1
+  fimse
+fim
